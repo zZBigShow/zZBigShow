@@ -1,4 +1,9 @@
 ## Hi there 👋
+I am John, a post-graduate Monash Student. I aspire to become a business analyst!!!
+
+I mostly work on coding languages such as R, Python and SQL. 
+
+This is a fresh profile. I will upload projects up here soon!
 
 <!--
 **zZBigShow/zZBigShow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
